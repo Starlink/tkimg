@@ -79,9 +79,9 @@ typedef struct ColormapData {   /* Hold color information for a window */
 
 #ifdef X_GetImage
 static int
-xerrorhandler(clientData, e)
-    ClientData clientData;
-    XErrorEvent *e;
+xerrorhandler(
+    ClientData clientData,
+    XErrorEvent *e)
 {
     return 0;
 }
